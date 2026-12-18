@@ -9,3 +9,13 @@
 
 ### Java interfész
 * 
+
+
+
+
+
+
+
+#### Fejlesztői ágak
+* master
+* dev1

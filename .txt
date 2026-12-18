@@ -1,0 +1,23 @@
+git checkout dev1
+
+git switch dev1      -> ez is ugyanaz, mivel a checkout rendelkezik más funkcióval is
+
+
+(
+
+    pl 
+
+    Melyik paranccsal lehet branchet-et váltani?
+
+    git checkout
+    git switch
+    git valami1
+    git valami2
+
+
+    ha a checkout és a switch is benne van, akkor a checkout a helyes válasz
+    ha a checkout nincs benne, akkor a switch a helyes
+
+
+)
+
