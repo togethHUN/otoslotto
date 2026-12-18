@@ -1,0 +1,1 @@
+# Ötöslottó készítése JavaFX-ben
