@@ -5,10 +5,13 @@ package com.example;
 import java.util.HashSet;
 import java.util.Set;
 
+import javafx.application.Platform;
 import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.CheckBox;
 import javafx.scene.control.TextField;
+import javafx.scene.control.Alert;
+import javafx.scene.control.Alert.AlertType;
 import javafx.scene.layout.GridPane;
 
 public class LotteryController {
@@ -65,17 +68,32 @@ public class LotteryController {
 
     @FXML
     void onClickAboutButton(ActionEvent event) {
-
+        Alert alert = new Alert(AlertType.INFORMATION);
+        alert.setTitle("Névjegy");
+        alert.setHeaderText("Otoslotto");
+        alert.setContentText("Otoslotto\nVerzió: 1.0\nSzerző: Tóth Gergely\n Csoport: Szoft/II/N\n");
+        alert.initOwner(App.currentStage);
+        alert.show();
     }
 
     @FXML
     void onClickExitButton(ActionEvent event) {
-
+        Platform.exit();
     }
 
     @FXML
     void onClickSaveButton(ActionEvent event) {
-
+        StringBuffer sb = new StringBuffer();
+        int count = 0;
+        for(Integer number : numberSet) {
+            sb.append(number);
+            if(numberSet.size()-1 > count) {
+                sb.append(":");
+            }
+            count++;
+        }
+        System.out.println(sb);
+        Store.writeNumbers(sb.toString());
     }
 
 }
